@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Anime.Com</title> 
+      <meta charset="UTF-8">
+      <meta name="viewport"
+      content="width=device-width ,
+      initial-scale=1.0">
+   <style>
+       *{
+           margin:0;
+           padding:0;
+           box-sizing: border-box;
+       }
+      .header{background-image:url('https://i.postimg.cc/zfT1k7K7/anime-crossover-blue-exorcist-fairy-tail-wallpaper-preview-1.jpg');
+           position:relative;
+           width:100%;
+           height:300px;
+           background-position:center;
+           background-size: cover;
+           align-items:flex-start;
+           display:flex;
+           justify-content:center;
+           gap:0px;
+      } 
+      .header::before{
+           content:'';
+           position:absolute;
+           top:0px;
+           left:0px;
+           width:100%;
+           height:50px;
+           background-color:white;
+           z-index:500;
+           border-bottom:
+           3px solid black;
+           gap:0px;
+       }
+       .header::after{
+           content:'';
+           position:absolute;
+           bottom:-35px;
+           left:0px;
+           width:100%;
+           height:40px;
+          background-color:transparent;
+           z-index:500;
+           border-bottom:
+           1px solid black;
+           z-index:500;
+       }
+       .search{
+           position:absolute;
+           width:20px;
+           padding:5px;
+           height:auto;
+           display: flex;
+           top:2px;
+           left:180px;
+           z-index:1000;
+           gap:4px;
+       }
+       .search input{
+           padding:5px 8px;
+           border:2px solid black;
+           border-radius:4px;
+           background:white;
+           color: #fff;
+           width:150px;
+           right:5px;
+       }
+       .search img{
+           width:40px;
+           cursor: pointer;
+       }
+       .search input:focus {
+           outline: 2px solid red;
+       } 
+       .Navi img{
+           position:absolute;
+           width:32px;
+           padding:0px;
+           height:auto;
+           display:flex;
+           top:10px;
+           left:10px;
+           z-index: 1000;
+       }
+       .teg{
+          font-size:13px;
+          line-height:1.2; 
+          text-align: center;
+          color:#555555;
+          margin:40px 20px 20px 20px;
+       }
+       .yobo{
+          text-align:center;
+          position:static;
+          padding:10px 0;
+          border-bottom:2px solid red;
+          font-size:20px;
+       }
+      .anime-info{
+         position:static;
+         display:block;
+         font-size:13px;
+         line-height:1.2; 
+         text-align: center;
+         margin:15px;
+         background-color:#f0f0f0;
+         padding:15px;
+         color:#555555;
+}
+.highlight{
+    color:blue;
+    font-size:15px;
+}
+ul{
+    display:flex;
+    width:100%;
+    padding:0;
+    margin:0;
+    flex-wrap:wrap;
+    list-style:none;
+    gap:10px;
+    justify-content:center;
+    align-items:flex-start;
+    max-width:900px;
+    gap:30px;
+}
+.ott,.ott-c, .ott-h{
+    text-align:center;
+    flex:0 0 auto;
+}
+.ott img ,.ott-c img , .ott-h img{
+   display:block;
+   margin:0 auto;    
+}
+.ott img{width:46px;}
+.ott-c img{width:42px;}
+.ott-h img{width:52px;}
+
+.zero{
+   font-size:20px;
+   color:black;
+   border-bottom:2px solid gray;
+   text-align:center;
+}
+.Otaku .otaku{
+   position:absolute ;
+   font-size:15px;
+   font-style:bold;
+   left:15px;
+}
+.ssb{
+  background-color:#f0f0f0;
+}
+.ss{
+    margin-left:30px;
+    font-size:12px;
+    gap:6px;
+    color:#555555;
+}
+.bbs{
+    margin-left:5px;
+    font-size:16px;
+    width:120px;
+    margin:6px;
+}
+.bsbs{
+    margin-left:10px;
+    font-size:14px;
+    margin:6px;
+}
+.s{
+  margin-left:30px;
+    font-size:11px;
+    gap:10px;  
+    margin:6px;
+    color:#555555;
+}
+.logos{
+    width:80px;
+    height:auto;
+    margin:10px;
+    margin-left:20px;
+    
+}
+.all-ani{
+    background-color:#f0f0f0;
+    width:100%;
+    padding:20px;
+    display:inline-block;
+    box-sizing:border-box;
+    text-align:center;
+}
+.all-ani img{
+    width:400px;
+    height:500px;
+    max-width:100%;
+    height:auto;
+    display:inline-block;
+    margin-bottom:35px;
+}
+.all-ani .intro{
+    text-align:left;
+    color:#555555;
+    font-size:12px;
+}
+.h5{
+    margin-left:15px;
+    color:black;
+    font-size:15px;
+}
+.ani{
+    display:flex;
+    gap:10px;
+    width:100%;
+    overflow-x:auto;
+    background-color:#f0f0f0;
+}
+.ani img{
+    width:350px;
+    height:500px;
+    padding:5px;
+    margin-left:10px;
+}
+.cards .infor{
+    margin-left:20px;
+    font-size:14px;
+    line-height:1.4;
+}
+.cards .infor h4{
+    margin:10px 0;
+    font-size:20px;
+    font-weight:bold;
+    color: black;
+}
+.cards .infor .se{
+    margin:5px 0;
+    font-size:15px;
+    color:black;
+}
+.cards .infor .ratting{
+    margin:5px 0;
+    font-size:15px;
+    color:black;
+    font-weight:bold;
+}
+.mangas{
+    font-size:17px;
+    margin-left:10px;
+}
+.mongo{
+    width:100%;
+    text-align:center;
+}
+.mongo .mangal{
+    align-items:center;
+    width:380px;
+    height:auto;
+    margin:10px;
+}
+.mongo .m .manga{
+    text-align:center;
+    color:#555555;
+    text-align:left,right;
+    font-size:13px;
+    background-color:#f0f0f0;
+    margin:10px;
+    border:1px solid black;
+}
+.mongo .mnga .nmga{
+    text-align:center;
+    color:#555555;
+    font-size:13px;
+    background-color:#f0f0f0;
+    margin:13px;
+    border:1px solid black;
+}
+.mongo .bkst{
+    align-items:center;
+    width:350px;
+    height:auto;
+    margin:10px;
+}
+.mongo .backstory{
+    text-align:left;
+    font-size:12px;
+    margin:10px;
+    color:#555555;
+    background-color:#f0f0f0;
+}
+.mongo .mangatoanime{
+    
+    text-align:center;
+}
+.allmnga{
+    width:100%;
+    border:5px solid #555555;
+    margin:18px
+    align-items:center;
+    text-align:center;
+    background-color:#f0f0f0;
+}
+.mangasec1 img{
+    width:150px;
+    margin:10px;
+    height:190px;
+    align-items:center;
+}
+.mangasec2 img{
+    width:150px;
+    margin:10px;
+    height:190px;
+    align-items:center;
+}
+.Hu5{
+    margin-top:100px;
+    font-size:20px;
+    text-align:center;
+    color:Red;
+    border-bottom:1px solid black;
+    margin-bottom:20px;
+    -webkit-text-stroke-width: 0.1px;   
+    -webkit-text-stroke-color: black; 
+}
+.animemovies{
+    text-align:center;
+    font-size:10px;
+    color:#555555;
+}
+.animovie{
+    overflow-x:auto;
+    display:flex;  
+    width:100%;
+    gap:10px;
+    overflow-y:hidden;
+    align-items:center;
+    text-align:center;
+}
+.animovie .movies {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align:left;
+    width:250px;
+    margin-left:30px;
+    margin-right:10px;
+}
+.animovie .movies .imgi{
+    width:230px;
+    height:430px;
+    padding:5px; 
+    object-fit:contain;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    z-index: 1;
+    margin-left:0;
+    transform-origin:center center;
+}
+.animovie .det{
+    margin-top:9px;
+    color:black; 
+    width:100%;
+    word-wrap:break-word;
+    white-space:normal;
+}
+.animovie .names{
+    color:black;
+    font-size:14px;
+    margin-bottom:7px;
+}
+.animovie .details{
+    color:#555555;
+    font-size:12px;
+    line-height:1.4;
+}
+.animovie .names,
+.animovie .details{
+    max-width:100%;
+    display:block;
+}
+.example {
+    background-color: #f0f0f0;
+    color: #555555;
+    text-align: left;
+    padding: 15px 0;
+    font-size: 14px;
+    border-top:1px solid black;
+}
+.example .bd{
+    text-align:left;
+    margin-left:10px;
+    font-size:13px;
+}
+.example .pp{
+    margin-left:10px;
+    font-size:12px;
+}
+.example .links{
+    color:black;
+    margin-left:10px;
+}
+.villainsrank{
+    text-align:center;
+    color:#555555;
+    font-size:15px;
+    margin-bottom:25px;
+}
+.v{
+    display:flex;
+    overflow-x:auto;
+    gap:15px;
+    overflow-y:hidden;
+    margin-bottom:25px;
+    margin-right:15px;
+}
+.villain{
+    flex:0 0 auto;
+    text-align:justify ;
+    font-size:12px;
+    align-items:center;
+    flex-direction:column;
+    gap:5px;
+    width:200px;
+    margin-left:15px;
+}
+.villain img{
+    border-radius:10px;
+    width:200px;
+    height:250px;
+    object-fit:cover;
+}
+.villain .nm{
+    font-size:13px;
+    margin:0;
+    text-align:left;
+    margin-bottom:5px;
+}
+
+ </style>
+ </head>
+   <body>
+   <div class="header">
+      <header>
+      <div class="search">
+          <input type="text"
+          placeholder="SEARCH..."
+          id="searchInput">
+          <img src="https://i.postimg.cc/BvrgT1t3/Picsart-25-09-13-21-26-33-985.png" class="search" alt="search"onclick="document.getElementById('searchInput').focus()">
+      </div>
+      <div class="Navi">
+          <img src="https://i.postimg.cc/YqHQVqqr/images-3-removebg-preview-1-1.png" alt="Navigation-bar">
+      </div>
+      </div>
+      </header>
+      <main>
+         <p class="teg">
+           <br> Welcome to<strong> Anime World </strong>- your<br> gateway to epic battles, unforgettable heroes, and timeless stories. Dive into the worlds of your favorite anime, discover hidden gems, and relive the moments that shaped anime culture.
+         </p>
+         <hr>
+         <br>
+         <br>
+         <p class="anime-info">
+          Anime basically Japanese style cartoons, but it’s way more than just kids’ stuff. You got crazy stories, deep emotions, mind-blowing fights, and characters that stick with you. Some are action-packed like <strong>Naruto </strong>or <strong>Attack on Titan</strong>, some are deep psychological stuff like <strong>Death Note</strong>. People watch it for fun, for hype, or even to feel inspired. The animation style is super detailed, colors pop, and music hits hard. And the plots? Bro, sometimes they mess with your brain in the best way. Trust me, once you get into anime, it’s addictive.<br><span class="highlight">{ ANIME }</span>
+         </p><br><br><br>
+         <H2 class="yobo">
+         <br><br>Where to Watch<br></H2>
+         <br>
+         <div class="div">
+           <ul>
+             <li class="ott-c"><img src="https://i.postimg.cc/YStcRnS2/Crunchyroll-logo-2018-vertical-1.png" alt="crunchyroll"><h3>Crunchyroll</h3></li>
+             <li class="ott"><img src="https://i.postimg.cc/wT8kLBHX/images-4-removebg-preview-1.png" alt="netflix"><h3>Netflix</h3></li>
+             <li class="ott"><img src="https://i.postimg.cc/P5xV5gNw/hulu-icon-1.png" alt="hulu"><h3>Hulu</h3></li>
+             <li  class="ott"><img src="https://i.postimg.cc/MZm9b6QB/Disney-plus-icon-1.png" alt="densep"><h3>Disney+</h3></li>
+             <li class="ott"><img src="https://i.postimg.cc/MHSrZXj6/images-4-1.jpg" alt="prime-video"><h3>Prime video</h3></li>
+             <li class="ott-h"><img src="https://i.postimg.cc/nhjK5pC0/images-5-removebg-preview-1.png" alt="hivid "><h3>Hidive</h3></li>
+           </ul>
+       </div> 
+       <br><br><br><br><br><br><br>
+       <br><br>
+       <div class="Otaku">
+       <h5 class="otaku">★ 
+       watch on !!</H5></div>
+       <br><br>
+       <H2 class="zero">Anime
+        Streaming Platforms Overview
+        </H2>
+        <br>
+        <div class="ssb">
+        <h2 class="bbs">
+        Crunchyroll:</H2>
+        <p class="ss">
+            <strong>Content:</strong> Specializes in anime simulcasts, offering a vast library of over 1,400 series and films.
+        </p>
+        <h4 class="bsbs">
+        Subscription Plans:
+        </h4>
+        <p class="ss"><strong>Fan:</strong> $7.99/month – Single device streaming.<br><strong>Mega Fan:</strong> $11.99/month – Stream on up to 4 devices, offline viewing, and access to Crunchyroll Game Vault.<br><strong>Ultimate Fan:</strong> $15.99/month – Includes all Mega Fan benefits plus exclusive merchandise discounts.</p>
+        <p class="s">
+           <strong>Free Tier:</strong> Ad-supported access with limited content. 
+        </p>
+        <p class="s"><strong>Note:</strong> Currently offering a promotional price of $1.99/month for the first two months when subscribed through Amazon Prime Video Channels. </p>
+       <h2 class="bbs">Netflix</h2>
+       <p class="ss">
+          <strong> Content :</strong> Diverse anime selection, including original productions and exclusive titles.
+       </p> 
+         <h4 class="bsbs">
+         Subscription Plans:</h4>
+         <p class="ss"><strong>Standard with Ads :</strong> $7.99/month.<br>
+<strong>Standard :</strong> $17.99/month.<br>
+<strong>Premium : </strong> $24.99/month.</p>
+        <p class="s"><strong>Features:</strong> Unlimited streaming across multiple devices, with plans varying in video quality and number of screens.</p>
+        <p class="s"><strong>Note:</strong> Offers a wide range of anime genres, from classics to new releases. 
+        </p>
+        <h2 class="bbs">
+          hulu  
+        </h2>
+        <p class="ss">
+          <strong> Content:</strong> Extensive library of anime series and movies, including simulcasts. 
+        </p>
+        <h4 class="bsbs">
+         Subscription Plans :   
+        </h4>
+        <p class="ss">
+         <strong>Ad-supported : </strong> $10.99/month.<br>
+<strong>Ad-free:</strong> $17.99/month.  
+        </p>
+        <p class="s">
+          <strong>Features :</strong> Access to a broad range of TV shows, movies, and exclusive content.  
+        </p>
+        <p class="s">
+          <strong>Note : </strong> Anime Network is available with any Hulu plan starting at $9.99/month.   
+        </p>
+        <h2 class="bbs">
+          Disney hotster  
+        </h2>
+        <p class="ss">
+          <strong>Content :</strong> Features a limited selection of anime titles, including Studio Ghibli films.  
+        </p>
+        <h4 class="bsbs">
+          Subscription Plans:  
+        </h4>
+        <p class="ss">
+           <strong>With Ads : </strong>$9.99/month.<br>
+<strong>Premium (No Ads) : </strong>$15.99/month. 
+        </p>
+        <p class="s">
+          <strong>Features : </strong>Access to Disney, Pixar, Marvel, Star Wars, and National Geographic content.  
+        </p>
+        <p class="s">
+         <strong>Note :</strong> Anime selection is limited compared to other platforms.    
+        </p>
+        <h2 class="bbs">
+          Prime-video  
+        </h2>
+        <p class="ss">
+          <strong>Content :</strong> Offers a selection of anime titles, including exclusive series.  
+        </p>
+        <h4 class="bsbs">
+           <strong>Subscription:</strong> Included with Amazon Prime membership. 
+        </h4>
+        <p class="ss">
+            
+        </p>
+        <p class="s">
+          <strong>Features :</strong> Access to a variety of content beyond anime, including movies, TV shows, and original productions.  
+        </p>
+        <p class="s">
+         <strong> Note :</strong> Anime content is available through the Prime Video interface.   
+        </p>
+        <h2 class="bbs">
+          Hidive  
+        </h2>
+        <p class="ss">
+           <strong>Content :</strong> Curated selection of anime titles, including dubs and simulcasts. 
+        </p>
+        <h4 class="bsbs">
+          Subscription Plans:  
+        </h4>
+        <p class="ss">
+           <strong> Monthly :</strong> $6.99/month.<br>
+<strong>Annual : </strong>$69.99/year (equivalent to $5.83/month).
+        </p>
+        <p class="s">
+            <strong>Features : </strong>Access to a growing library of anime with a focus on niche titles.
+        </p>
+        <p class="s">
+         <strong>Note :</strong> Offers a 7-day free trial for new subscribers.    
+        </p><br>
+        </div>
+        <br>
+        <br>
+        <br>
+        <img src="https://i.postimg.cc/hGzCcgYy/Anime-Logo-PNG-Isolated-Image-1.png" class="logos" alt="anime-logo">
+        <br>
+        <br>
+        <br>
+        <div class="all-ani">
+            <img src="https://i.postimg.cc/7LB973Pb/Messenger-creation-8-C262-E76-12-B3-4483-A5-A9-15-BD60-CC777-E.jpg" alt="All-Anime">
+            <br>
+            <p class="intro">Anime is not just cartoons; it’s a storytelling universe from Japan where each episode is like a chapter in a book. Most anime are released episode by episode, letting the story breathe and characters grow gradually. Unlike typical animation, anime often dives deep into human emotions, philosophy, or dark themes, making even a “slice of life” show feel intense. Not all cartoons are anime—anime has a distinct Japanese art style, storytelling approach, and cultural flavor. Genres are vast: romance can be heartbreaking, action can be brutal, psychological series can twist your mind, horror can linger in your thoughts, and comedy can be sharp yet clever. Watching anime is like stepping into someone else’s world, where every episode can surprise, move, or challenge you.</p>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <H5 class="h5">
+        There are some Populer 
+        animes</H5>
+            <div class="ani">
+    <div class="cards">
+    <img src="https://i.postimg.cc/6qZTdB0m/ems-1-c-HJk-LWVtcy1hc3-Nld-HMvd-HZz-ZXJp-ZXMv-Mz-Rl-Nm-Fm-N2-Mt-Nj-A2-Mi00-MTUw-LTg2-MGYt-OGZl-N2-M5-OGRj-ZWUz-Ln-Bu-Zw-1.jpg" alt="solo-leaviling">
+    <div class="infor">
+        <h4>Solo Leveling</h4>
+      <p class="Se">T. Seasons: 2</p>
+    <p class="se"> T. Episodes: 25</p>
+      <p class="ratting">
+      Rating: ~16–18+</p>
+    </div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/vZ08x1ym/images-22-1.jpg" alt="jujutsu-kaisen">
+    <div class="infor">
+       <h4>Jujutsu Kaisen</h4>
+       <p class="se">
+        T. Seasons: 2 (3rd announced)   
+       </p> 
+       <p class="se">
+        T. Episodes: 47 (S1:24, S2:23)
+       </p>
+       <p class="ratting">
+           Rating: ~16–18+
+       </p>
+    </div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/3xxYhKGQ/images-23-1.jpg" alt="attack-on-titten">
+    <div class="infor">
+        <h4>Attack on Titan</h4>
+        <p class="se">T. Seasons: 4 (Final split parts)</p>
+        <p class="se">T. Episodes: ~94 + specials</p>
+        <p class="ratting">
+            Rating: ~18+
+        </p>
+    </div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/Qt4c6NcN/images-24-1.jpg" alt="demon-slayer">
+    <div class="infor">
+        <h4>
+        Demon Slayer
+        (Kimetsu no Yaiba)</h4>
+        <p class="se">
+            T. Seasons: 3 + movie arcs (ongoing)
+        </p>
+        <p class="se">T. Episodes: ~63+ (including specials)</p>
+        <p class="ratting">Rating: ~15–18+</p>
+    </div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/FzSg75J9/images-26-1.jpg" alt="death-note">
+    <div class="infor">
+        <h4>Death Note</h4>
+      <p class="se">T. Seasons: 1</p>
+      <p class="se">T. Episodes: 37</p>
+      <p class="ratting">
+      Rating: ~16–18+</p>
+    </div></div><div class="cards">
+    <img src="https://i.postimg.cc/63kCsjbF/MV5-BMTNj-NGU4-NTUt-Ym-Vj-My00-Yj-Ri-LTkx-MWUt-Nz-Zk-MDNi-Yj-Zh-Nm-Vi-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" alt="one-piece">
+    <div class="infor">
+        <h4>One Piece</h4>
+        <p class="se">T. Seasons: Ongoing (over 20 arcs, continuous run)</p>
+    <p class="se">T. Episodes: 1140+ (as of 2025)</p>
+    <p class="ratting">Rating: ~16+</p>
+    </div>
+    </div><div class="cards">
+    <img src="https://i.postimg.cc/90yZcdv0/images-27-1.jpg" alt="chansaw-man">
+    <div class="infor">
+        <h4>Chainsaw Man</h4>
+        <p class="se">T. Seasons: 1 (so far)</p>
+        <p class="se">T. Episodes: 12</p>
+        <p class="ratting">Rating: 17+</p>
+    </div>
+    </div><div class="cards">
+    <img src="https://i.postimg.cc/qMd2jF33/images-20-1.jpg" alt="Naruto">
+    <div class="infor">
+        <h4>Naruto</h4>
+        <p class="se">T. Seasons: 5 (original Naruto) + 21 (Shippuden arcs counted</p>
+        <p class="se">T. Episodes: 220 (Naruto) + 500 (Shippuden) = 720 total</p>
+        <p class="ratting">Rating: 13+</p>
+        </div>
+    </div><div class="cards">
+    <img src="https://i.postimg.cc/7ZH0yTXP/images-28-1.jpg" alt="alya-s.h.h.f.i.r">
+    <div class="infor">
+        <h4>Alya Sometimes Hides Her Feelings in Russian</h4>
+        <p class="se">T. Seasons: 1 (ongoing 2024)</p>
+        <p class="se">T. Episodes: 12 (season 1)</p>
+        <p class="ratting">Rating: 13+</p>
+        </div>
+    </div><div class="cards">
+    <img src="https://i.postimg.cc/7ZH0yTXP/images-28-1.jpg" alt="alya-s.h.h.f.i.r">
+    <div class="infor">
+        <h4>Alya Sometimes Hides Her Feelings in Russian</h4>
+        <p class="se">T. Seasons: 1 (ongoing 2024)</p>
+        <p class="se">T. Episodes: 12 (season 1)</p>
+        <p class="ratting">Rating: 13+</p>
+    </div></div><div class="cards">
+    <img src="https://i.postimg.cc/zf3hyZ99/ar-B3-L9p-ZZBSz-UPSC8-BEv8c3-X0b-F-1.jpg" alt="Tokyo-revengers">
+    <div class="infor">
+        <h4>Tokyo Revengers</h4>
+        <p class="se">
+         T. Seasons: 3   
+        </p>
+        <p class="se">
+          T. Episodes: 62  
+        </p>
+        <p class="ratting">
+          Rating: 17+  
+        </p>
+        </div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/rF8Kd24Q/Classroom-of-the-Elite-1.jpg" alt="classroom-of-the-e">
+    <div class="infor">
+        <h4>
+          Classroom of the Elite  
+        </h4>
+        <p class="se">
+          T. Seasons: 3  
+        </p>
+        <p class="se">
+         T. Episodes: 37   
+        </p>
+        <p class="ratting">
+          Rating: 17+  
+        </p>
+        </div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/Y0tqmQvh/images-29-1.jpg" alt="my-hero-accadamia">
+    <div class="infor">
+        <h4>
+           My Hero Academia 
+        </h4>
+        <p class="se">
+           T. Seasons: 7 (as of 2025) 
+        </p>
+        <p class="se">
+          T. Episodes: 146+ (season 7 ongoing)  
+        </p>
+        <p class="ratting">
+          Rating: 13+  
+        </p></div>
+    </div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/wxkBY4rJ/images-31-1.jpg" alt="blue-lock">
+    <div class="infor">
+        <h4>
+         Blue Lock   
+        </h4>
+        <p class="se">
+         T. Seasons: 2 (season 2 ongoing)   
+        </p>
+        <p class="se">
+          T. Episodes: 24+ (season 2 airing)  
+        </p>
+        <p class="ratting">
+         Rating: 13+   
+        </p>
+    </div></div><div class="cards">
+    <img src="https://i.postimg.cc/52D4ShHc/images-32-1.jpg" alt="Vinland-saga">
+    <div class="infor">
+        <h4>
+          Vinland Saga  
+        </h4>
+        <p class="se">
+           T. Seasons: 2 
+        </p>
+        <p class="se">
+           T. Episodes: 48 
+        </p>
+        <p class="ratting">
+          Rating: 17+  
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/hjBKHVbp/images-25-1.jpg" alt="Spy-X-Family">
+    <div class="infor">
+        <h4>
+         Spy x Family   
+        </h4>
+        <p class="se">
+         T. Seasons: 2 (plus a movie)   
+        </p>
+        <p class="se">
+          T. Episodes: 37  
+        </p>
+        <p class="ratting">
+          Rating: 13+  
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/0jHR2SDg/images-36-1.jpg" alt="Fairy-tail">
+    <div class="infor">
+        <h4>
+        Fairy Tail    
+        </h4>
+        <p class="se">
+         T. Seasons: 9   
+        </p>
+        <p class="se">
+        T. Episodes: 328    
+        </p>
+        <p class="ratting">
+            Rating: 13+
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/YCYVTZnB/images-33-1.jpg" alt="Dragon-ball-Z">
+    <div class="infor">
+        <h4>
+          Dragon Ball Z  
+        </h4>
+        <p class="se">
+         T. Seasons: 9   
+        </p>
+        <p class="se">
+         T. Episodes: 291   
+        </p>
+        <p class="ratting">
+         Rating: 13+   
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/Qtxy9tXj/images-39-1.jpg" alt="mobpsycho-100">
+    <div class="infor">
+        <h4>
+        Mob Psycho 100    
+        </h4>
+        <p class="se">
+         T. Seasons: 3   
+        </p>
+        <p class="se">
+         T. Episodes: 37   
+        </p>
+        <p class="ratting">
+         Rating: 13+   
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/yxCnh8KJ/images-34-1.jpg" alt="Hunter-X-Hunter">
+    <div class="infor">
+        <h4>
+        Hunter × Hunter    
+        </h4>
+        <p class="se">
+          T. Seasons: 6 (2011 version)  
+        </p>
+        <p class="se">
+        T. Episodes: 148    
+        </p>
+        <p class="ratting">
+         Rating: 13+   
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/MKDtRwFT/images-40-1.jpg" alt="assassination-C.">
+    <div class="infor">
+        <h4>
+         Assassination Classroom   
+        </h4>
+        <p class="se">
+            T. Seasons: 2
+        </p>
+        <p class="se">
+            T. Episodes: 47
+        </p>
+        <p class="ratting">
+        Rating: 13+    
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/XqgKwKxh/images-41-1.jpg" alt="code-geass">
+    <div class="infor">
+        <h4>
+          Code Geass  
+        </h4>
+        <p class="se">
+         T. Seasons: 2 (R1 & R2 / Lelouch of the Rebellion)   
+        </p>
+        <p class="se">
+            T. Episodes: 50
+        </p>
+        <p class="ratting">
+          Rating: 13+  
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/xjGPDYYR/images-42-1.jpg" alt="bleach">
+    <div class="infor">
+        <h4>
+        Bleach    
+        </h4>
+        <p class="se">
+         T. Seasons: 16 (original 2004–2012) + 1 final season (Thousand-Year Blood War)   
+        </p>
+        <p class="se">
+           T. Episodes: 366 + 52 (final season) = 418 total 
+        </p>
+        <p class="ratting">
+           Rating: 13+ 
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/x1Zvy1y0/images-43-1.jpg" alt="Akame-ga-kill">
+    <div class="infor">
+     <h4>
+     Akame ga Kill!    
+     </h4>   
+    <p class="se">
+       T. Seasons: 1 
+    </p>
+    <p class="se">
+        T. Episodes: 24
+    </p>
+    <p class="ratting">
+      Rating: 17+  
+    </p></div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/Qt3W09Br/images-38-1.jpg" alt="Re:zero">
+    <div class="infor">
+        <h4>
+         Re:Zero − Starting Life in Another World   
+        </h4>
+        <p class="se">
+        T. Seasons: 2    
+        </p>
+        <p class="se">
+          T. Episodes: 50+ (S1: 25, S2: 25+)  
+        </p>
+        <p class="ratting">
+        Rating: 16+    
+        </p>
+    </div></div>
+    <div class="cards">
+    <img src="https://i.postimg.cc/LX2njc79/images-44-1.jpg" alt="tokyo-majin">
+    <div class="infor">
+        <h4>
+        Tokyo Majin    
+        </h4>
+        <p class="se">
+            T. Seasons: 2
+        </p>
+        <p class="se">
+            T. Episodes: 26
+        </p>
+        <p class="ratting">
+            Rating: 16+
+        </p>
+    </div></div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <H5 class="mangas">
+        manga?
+    </H5>
+    <div class="mongo">
+        <img src="https://i.postimg.cc/1XDXMDgr/images-23-2.jpg" class="mangal" alt="manga-image">
+        <div class="m">
+        <p class="manga">
+            Manga is Japanese comic art that tells stories through detailed black-and-white panels. Unlike Western comics, manga is read right to left. It covers every genre—action, romance, horror, slice-of-life—and is loved by all age groups<br> in Japan. Many famous anime, like Naruto or One Piece, began as manga before becoming animated hits.
+        </p></div>
+        <div class="mnga">
+            <p class="nmga">
+              Manga is more than entertainment—it’s a cultural phenomenon. Weekly magazines like Shonen Jump publish chapters that, if popular, are collected into volumes and sometimes adapted into anime or live-action films. Genres are broad: Shōnen (action for teens), Shōjo (romance for girls), Seinen (mature themes), and Josei (realistic adult stories). Legendary creators like Osamu Tezuka shaped modern manga, and today, digital platforms make it global. For many fans, manga’s emotional depth and unique art style offer a storytelling experience unmatched anywhere else.  
+            </p>
+            </div><br><br>
+        <H5 class="mangatoanime">manga to anime</H5>
+        <img src="https://i.postimg.cc/ZRKvJJYz/91-AOn-Fy-U6c-L-UF1000-1000-QL80-1.jpg" class="bkst" alt="manga-story">
+        <p class="backstory">
+         When a manga gets popular enough, an anime studio decides to bring it to life. They take the story and the artwork, and start planning everything carefully—like how many episodes to make, what parts of the manga to include, and sometimes they tweak scenes so it looks better in motion. Then comes the storyboard phase, where they basically “pre-animate” the story with rough sketches, planning camera angles, character positions, and scene flow.
+
+Next, character designers turn the manga drawings into models suitable for animation, adding colors, multiple expressions, and poses. Background artists create the world around them, either digitally or painted by hand, making the setting feel alive. Animators then jump in: senior animators draw the key frames, which are the extreme movements, and junior animators fill in the in-between frames to make everything smooth. After that, the characters are colored digitally and combined with the backgrounds, lighting, and special effects, so it looks like a real moving world.
+
+Once the visuals are ready, voice actors come in to give life to the characters. They record dialogue, sometimes adjusting timing to match the animation, and sound effects are added for punches, magic, or ambient noise. Music is composed to set the mood for every scene. Finally, everything is edited together, making sure scenes flow perfectly, effects look right, and the pacing feels natural. After a final review from the director and producers, the episode is ready to air on TV or streaming platforms.
+
+So basically, the manga is like the skeleton, and the anime builds the muscles, skin, voice, and soul on top of it—turning still drawings into a living, moving story that fans can watch and feel.   
+        </p>
+    </div>
+    <br><br><br>
+    <div class=allmnga>
+    <div class="mangasec1">
+        <img src="https://i.postimg.cc/gj4r4yJh/SIP-245006-cover-No-UPC-1080x-1.jpg" alt="manga">
+        <img src="https://i.postimg.cc/fTZxK5HV/A19-Ir-G90h-BL-UF1000-1000-QL80-1.jpg" alt="manga"></div>
+        <div class="mangasec2">
+        <img src="https://i.postimg.cc/kMScw2qp/91jahq5-PI2-L-UF1000-1000-QL80-1.jpg" alt="manga">
+        <img src="https://i.postimg.cc/y8jn92s6/s-l1200-1.jpg" alt="manga"></div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <H4 class="Hu5">
+    Ultimate Anime Movie Collection
+    </H4>
+    <p class="animemovies">
+        Anime movies are cinematic masterpieces, far beyond normal TV anime series. They have bigger budgets, smoother animation, and ultra-detailed artwork. With dynamic camera angles, advanced effects, vibrant colors, and orchestral music, every scene feels alive. Large teams of animators and careful editing make anime movies visually stunning and unforgettable.
+    </p><br>
+    <div class="animovie">
+      <div class="movies">
+         <img src="https://i.postimg.cc/QxMV2qXY/images-1.jpg" class="imgi" alt="demon-slayer">
+          <div class="det">
+          <h4 class="names">
+             Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle (2025) 
+          </h4>
+          <p class="details">
+            <strong>Details:</strong> This film is a direct continuation of the anime series, focusing on Tanjiro and his allies battling demons in the Infinity Castle.   
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/L8LSwqZ0/MV5-BYm-Ew-Nj-Iy-NDIt-Nj-Vj-OS00-Nj-M5-LWJl-OGUt-ODI4-YWFl-Zm-Q0-Mj-Jm-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="demon-slayer">
+          <div class="det">
+          <h4 class="names">
+            Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train (2020)  
+          </h4>
+          <p class="details">
+            <strong> Details: </strong>Tanjiro and his companions embark on a mission aboard the Mugen Train to confront a powerful demon. 
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/15chKxxL/MV5-BNTEy-Nm-Ew-OWUt-Yzky-OC00-ZTQ4-LTll-Zm-Ut-Mjk0-Y2-Yw-OGUz-Yj-Ri-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="Spirited-away">
+          <div class="det">
+          <h4 class="names">
+            Spirited Away (2001)  
+          </h4>
+          <p class="details">
+          <strong>Details:</strong> A young girl becomes trapped in a mysterious, magical world and must find a way to rescue her parents and return home.  
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/4Nw2dXRN/91-IWd-Bo4-Tn-L-UF1000-1000-QL80-1.jpg" class="imgi" alt="weatharing-with-you">
+          <div class="det">
+          <h4 class="names">
+            Weathering with You (2019)  
+          </h4>
+          <p class="details">
+            <strong>Details:</strong> A runaway teenager befriends a girl who can control the weather, leading to unforeseen consequences.   
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/k4dvsHPp/images-1-1.jpg" class="imgi" alt="Ponyo">
+          <div class="det">
+          <h4 class="names">
+           Ponyo (2008)   
+          </h4>
+          <p class="details">
+           <strong>Details:</strong> A young boy befriends a goldfish princess who longs to become human, causing a series of magical events.    
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/Y0DF5nTk/GF25-Posters-6-Howls-A-min-1.jpg" class="imgi" alt="howls-moving-catsle">
+          <div class="det">
+          <h4 class="names">
+           Howl's Moving Castle (2004)   
+          </h4>
+          <p class="details">
+           <strong>Details:</strong> A young woman is transformed into an elderly woman and seeks refuge in a magical moving castle, where she meets a mysterious wizard.    
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/CLfdMxqb/MV5-BY2-Q3-Mm-Ey-OGYt-Nz-Ux-My00-Mjkw-LTg2-ZTIt-OGIw-Ym-Fm-ZGRh-ODBk-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="dragon-ball-superhero">
+          <div class="det">
+          <h4 class="names">
+             Dragon Ball Super: Super Hero (2022) 
+          </h4>
+          <p class="details">
+           <strong>Details:</strong> Piccolo and Gohan face off against the newly reformed Red Ribbon Army, featuring advanced CGI animation.    
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/50TYpYzN/MV5-BNDYz-NGMy-OWQt-Zj-U3-Ny00-NTI2-LWIw-ZTQt-MDA2-YTUy-OGUw-Nj-Nj-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="One-piece">
+          <div class="det">
+          <h4 class="names">
+           One Piece: Stampede (2019)   
+          </h4>
+          <p class="details">
+           <strong>Details:</strong> The Straw Hat Pirates participate in a massive pirate festival, leading to an all-out battle for treasure.   
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/x8grnHP9/ems-c-HJk-LWVtcy1hc3-Nld-HMvb-W92a-WVz-Lz-Ew-YWYx-ZTNj-LWMx-ODEt-NDc0-Yy04-N2-Qx-LWI3-Mj-Fm-Nm-Vi-NDhl-Yy5qc-Gc-1.jpg" class="imgi" alt="all-of-avengelion">
+          <div class="det">
+          <h4 class="names">
+           Evangelion: End of Evangelion (1997)   
+          </p>
+          <p class="details">
+            <strong>Details:</strong> A film that serves as an alternate ending to the original Neon Genesis Evangelion series, delving into deep psychological themes.  
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/q7CdyNpG/images-2-1.jpg" class="imgi" alt="pokemon">
+          <div class="det">
+          <h4 class="names">
+              Pokémon: The First Movie (1998)
+          </h4>
+          <p class="details">
+           <strong>Details: </strong>Ash and his friends encounter the powerful Mewtwo, leading to a battle that questions the nature of existence.   
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/pTx1rrrr/images-3-1.jpg" class="imgi" alt="castle-in-the-sky">
+          <div class="det">
+          <h4 class="names">
+          Castle in the Sky (1986)     
+          </h4>
+          <p class="details">
+  <strong>Details:</strong> A young boy and girl search for a legendary floating island, encountering pirates and government agents along the way.           
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/nVS0b04C/vhdvu0hyyb6k6kuyt8qjwtz9one-1.jpg" class="imgi" alt="i-wanto-eat-your-pancreas">
+          <div class="det">
+          <h4 class="names">
+            I Want to Eat Your Pancreas (2018)   
+          </h4>
+          <p class="details">
+        <strong>Details:</strong> A high school student discovers his classmate's secret illness and forms a deep bond with her.      
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/B6QcRKtT/images-4-1.jpg" class="imgi" alt="Princess-Mononoke">
+          <div class="det">
+          <h4 class="names">
+         Princess Mononoke (1997)     
+          </h4>
+          <p class="details">
+         <strong>Details:</strong> Set in the Muromachi period, the film follows Ashitaka, a young Emishi prince who becomes embroiled in the conflict between humans and the gods of the forest.      
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/Z588RcdP/MV5-BOTQ5-YTlj-ZTIt-Ym-Y0-Yy00-Nm-Ey-LTg3-Y2-Qt-NTM0-MGQw-Nj-My-Zjdl-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="In-the-corner-ofthe-world">
+          <div class="det">
+          <h4 class="names">
+           In This Corner of the World (2016)   
+          </h4>
+          <p class="details">
+             <strong>Details:</strong> The story follows Suzu Urano, a young woman who marries and moves to Kure during World War II, depicting her daily life and struggles during the war.  
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/Cdy8MBM6/MV5-BOTFi-Nz-Ri-OWEt-YTQw-Ny00-Nm-Ri-LWE0-ZWYt-NTE0-Yj-Ex-Zj-Fm-Zjkw-Xk-Ey-Xk-Fqc-Gc-V1-FMjpg-UX1000-1.jpg" class="imgi" alt="A-silent-voice">
+          <div class="det">
+          <h4 class="names">
+           A Silent Voice (2016)   
+          </h4>
+          <p class="details">
+          <strong>Details:</strong> A story about a young man seeking redemption for bullying a deaf girl in his youth, exploring themes of bullying, disability, and forgiveness.     
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/x15P551f/wolfchildren-1.jpg" class="imgi" alt="wolf-children">
+          <div class="det">
+          <h4 class="names">
+           Wolf Children (2012)   
+          </h4>
+          <p class="details">
+      <strong>Details:</strong> The film follows a mother raising her two children, who are half-human, half-wolf, as they navigate life and identity.         
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/9024v3Lv/MV5-BZGMy-Ym-Fm-Nzgt-MWQ4-NS00-MWE2-LTg4-Ym-Et-ZGY1-MTBi-ODE0-Ym-E5-Xk-Ey-Xk-Fqc-Gc-V1-FMjpg-UX1000-1.jpg" class="imgi" alt="Your-lie-in-april">
+          <div class="det">
+          <h4 class="names">
+          Your Lie in April (2014–2015)    
+          </h4>
+          <p class="details">
+          <strong>Details:</strong> A young pianist's life changes after meeting a spirited violinist, rekindling his passion for music and life.     
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/SxHxBFsD/Kimi-no-Na-wa-Visual-1.jpg" class="imgi" alt="Your-Name">
+          <div class="det">
+          <h4 class="names">
+          Your Name (2016)    
+          </h4>
+          <p class="details">
+        <strong> Details:</strong> Two teenagers swap bodies and develop a connection, leading them to uncover a deeper mystery.      
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/76scRDPL/MV5-BZTI5-Yj-I2-Nm-Ut-ZDdl-Ni00-ZWY3-LTkz-NTEt-N2-Vi-Mj-Uy-Mm-Jj-ODZm-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="5-centimiters-per-second">
+          <div class="det">
+          <h4 class="names">
+         5 Centimeters per Second (2007)     
+          </h4>
+          <p class="details">
+      <strong>Details:</strong> A story about the challenges of long-distance relationships and the passage of time, told through three interconnected segments.        
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/4dSL55w7/81-R8-He-REVw-L-1.jpg" class="imgi" alt="Clanned-After-Story">
+          <div class="det">
+          <h4 class="names">
+         Clannad: After Story (2008–2009)     
+          </h4>
+          <p class="details">
+    <strong>Details:</strong> The continuation of Clannad, focusing on the protagonist's life after high school and the challenges of adulthood.      
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/8PMG7JPB/MV5-BMjc4-MDI2-ZGUt-OGZk-NS00-ZDFi-LTll-YTYt-NGRm-ZDgx-N2-Fi-Mj-Uz-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="When-Marnie-was-there">
+          <div class="det">
+          <h4 class="names">
+         When Marnie Was There (2014)     
+          </h4>
+          <p class="details">
+    <strong>Details:</strong> A young girl forms a friendship with a mysterious girl named Marnie, leading to a journey of self-discovery.          
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/jScGfzVN/MV5-BYjdi-MDdl-MDIt-OGM4-Ny00-Ym-E4-LTk0-MTEt-MGRh-M2-Y4-OWZk-ZDZk-Xk-Ey-Xk-Fqc-Gc-V1-1.jpg" class="imgi" alt="The-Garden-of-words">
+          <div class="det">
+          <h4 class="names">
+        The Garden of Words (2013)      
+          </h4>
+          <p class="details">
+        <strong>Details:</strong> A story about a young boy and an older woman who meet in a garden during rainy mornings, forming an unexpected bond.      
+          </p>
+          </div>
+      </div>
+      <div class="movies">
+         <img src="https://i.postimg.cc/CLF7q9wP/MV5-BNj-Q2-Zjkx-NTct-Zj-I3-Yi00-MDM1-LWI3-MWEt-MTcx-MTU4-Mz-Q5-Mzhh-Xk-Ey-Xk-Fqc-Gc-V1-FMjpg-UX1000-1.jpg" class="imgi" alt="Tamako-love-story">
+          <div class="det">
+          <h4 class="names">
+        Tamako Love Story (2014)      
+          </h4>
+          <p class="details">
+     <strong>Details:</strong> A continuation of Tamako Market, focusing on the romantic developments between the main characters.         
+          </p>
+          </div>
+      </div> 
+     </div>
+     <br>
+     <br>
+     <br>
+     <br>
+     <h5 class="villainsrank">Legendary anime villains ranked by fear, impact and intelligence.</h5>
+     <div class="v">
+         <div class="villain">
+           <img src="https://i.postimg.cc/JzqZ8s5F/images-4-1.jpg"alt="">
+           <h5 class="nm">
+           <strong>Name :</strong> Johan Liebert {Monster}    
+           </h5>
+           <p class="pd">
+         <strong>Info :</strong> A villain with no superpowers, yet the most terrifying. Johan manipulates people into killing, going insane, or destroying themselves. His weapon is fear itself—making him the embodiment of psychological horror      
+           </p>
+           </div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/8kt274Pp/1084b6c1cedfdd24411773135b28b409-1.jpg" alt="">
+           <h5 class="nm">
+        <strong>Name :</strong> Madara Uchiha {Naruto Shippuden}       
+           </h5>
+           <p class="pd">
+         <strong>Info :</strong> A visionary and a godlike force. With sheer strategy and unmatched power, Madara aimed to rewrite history itself through the Infinite Tsukuyomi. His presence shook the entire shinobi world.      
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/zB1rkG42/abacd4515514ebf383c0abefde7310e1-1.jpg" alt="">
+           <h5 class="nm">
+             <strong>Name :</strong> Sosuke Aizen {Bleach}  
+           </h5>
+           <p class="pd">
+       <strong>Info :</strong> The calm manipulator who had every step of Soul Society planned in advance. Aizen uses intellect, deception, and overwhelming power to control events like a chessboard.        
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/MK0dcKYX/20ca59077b22ab76ed75f3aaac82d69b-1.jpg" alt="">
+           <h5 class="nm">
+         <strong>Name :</strong> Dio Brando {JoJo’s Bizarre Adventure}      
+           </h5>
+           <p class="pd">
+      <strong>Info :</strong> Pure arrogance and cruelty with unmatched charisma. Dio is an iconic villain whose legacy spans generations, making him unforgettable in anime history.
+               
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/rskwzJ84/9024a1b79d0632eba6a18ae1662ddb3f-1.jpg" alt="">
+           <h5 class="nm">
+  <strong>Name :</strong> Meruem {Hunter × Hunter}             
+           </h5>
+           <p class="pd">
+  <strong>Info :</strong> Pure arrogance and cruelty with unmatched charisma. Dio is an iconic villain whose legacy spans generations, making him unforgettable in anime history.
+               
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/W1Hp0j2K/709345d2da16734a57e953adfe4ba9d2-1.jpg" alt="">
+           <h5 class="nm">
+               <strong>Name :</strong> Yoshikage Kira {JoJo’s Bizarre Adventure: Diamond is Unbreakable}
+           </h5>
+           <p class="pd">
+        <strong>Info :</strong> A seemingly ordinary man hiding as a terrifying serial killer. Obsessed with hands, Kira’s calm desire to “live quietly” contrasts with his gruesome crimes, making him chillingly disturbing.       
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/L4WPSKyK/Messenger-creation-25303862-FD1-B-4-F29-8-D63-1-BDC11557881.jpg" alt="">
+           <h5 class="nm">
+       <strong>Name :</strong> Ryomen Sukuna {Jujutsu Kaisen}        
+           </h5>
+           <p class="pd">
+      <strong>Info :</strong> A sadistic, unpredictable curse whose very smile shifts the tone of the series. Sukuna embodies cruelty, confidence, and destructive enjoyment.         
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/RFbTBW4C/3b7809c4bb81490e8e8370dda4f861ea8107210761a63e27dfc2c78616547094-1.jpg" alt="">
+           <h5 class="nm">
+               <strong>Name :</strong> Muzan Kibutsuji {Demon Slayer}
+           </h5>
+           <p class="pd">
+    <strong>Info :</strong> The origin of all demons and the manipulative puppet master of countless tragedies. Selfish and ruthless, Muzan spreads fear but hides cowardice at his core.
+               
+           </p></div> 
+           <div class="villain">
+        <img src="https://i.postimg.cc/ZRpqz2n1/itachi-uchiha-v0-uq9bah1u441c1-1.jpg" alt="">
+           <h5 class="nm">
+        <strong>Name :</strong> Itachi Uchiha {Naruto}       
+           </h5>
+           <p class="pd">
+           <strong>Info :</strong> The tragic villain who massacred his entire clan in one night. His mystery and aura of fear shaped Naruto’s story, even before the truth of his sacrifice was revealed.    
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/h4zYGBwJ/29f42edd30945555022b5fb2246b76af-1.jpg" alt="">
+           <h5 class="nm">
+         <strong>Name :</strong> All For One {My Hero Academia}      
+           </h5>
+           <p class="pd">
+     <strong>Info :</strong> A long-term manipulator and symbol of fear, stealing and stockpiling countless quirks. While powerful and strategic, his personality is less unique compared to others.          
+           </p></div>
+           <div class="villain">
+        <img src="https://i.postimg.cc/7LnBpPfB/ea0f5e7f9b24e947ecb02619b0646991-1.jpg" alt="">
+           <h5 class="nm">
+           <strong>Name :</strong> Suguru Geto {Jujutsu Kaisen}    
+           </h5>
+           <p class="pd">
+               <strong>Info :</strong> Once a respected sorcerer, now an ideology-driven villain. His belief in a cursed new world defines him, though he lacks the overwhelming mastermind level of Aizen or Johan.
+           </p></div>
+           <div class="villain">
+           
+        <img src="https://i.postimg.cc/267fwD3J/f4c3da9c838b1b6ced58488fcb2c9931-1-1.jpg" alt="">
+           <h5 class="nm">
+          <strong>Name :</strong> Light Yagami / Kira {Death Note}     
+           </h5>
+           <p class="pd">
+            <strong>Info :</strong> A brilliant student turned god-complex villain. With the Death Note, Light shaped himself as judge and executioner. His fall from genius to arrogance remains one of anime’s most iconic downfalls.   
+           </p></div>
+           
+     </div>
+      </main>
+     <footer class="example">
+     <br>
+  <p class="pp">© 2025 Anime Web. All anime images, characters, and related content are 
+  the property of their respective copyright owners. <br> 
+  This website is a personal, non-commercial project created solely for coding practice and learning purposes. <br> 
+  No copyright infringement is intended.</p>
+  <br>
+  <br>
+  <h6 class="bd">BANGLADESH</h6>
+  <br>
+  <br>
+  <p class="links">
+  Watch animes on
+</p>
+<br>
+<ul class="link">
+  <li><a href="https://www.crunchyroll.com" target="_blank">Crunchyroll</a></li>
+  <li><a href="https://www.netflix.com" target="_blank">Netflix</a></li>
+  <li><a href="https://www.Hotster.com" target="_blank">Densey-Hotster</a></li>
+  <li><a href="https://www.hulu.com" target="_blank">Hulu</a></li>
+  <li><a href="https://www.primeVideo.com/Prime-Video" target="_blank">Prime Video</a></li>
+</ul>
+</footer> 
+<script>
+  // carousel.js
+document.addEventListener('DOMContentLoaded', () => {
+    const carousel = document.querySelector('.animovie');
+    if (!carousel) return; // safety check
+    const images = carousel.querySelectorAll('.imgi');
+
+    function setActiveImage() {
+        const carouselRect = carousel.getBoundingClientRect();
+        const center = carouselRect.left + carouselRect.width / 2;
+
+        images.forEach(img => {
+            const imgRect = img.getBoundingClientRect();
+            const imgCenter = imgRect.left + imgRect.width / 2;
+            const distance = Math.abs(center - imgCenter);
+
+            if (distance < imgRect.width / 2) {
+                img.style.transform = 'scale(1.3)';
+                img.style.filter = 'brightness(1)';
+                img.style.zIndex = '10';
+            } else {
+                img.style.transform = 'scale(1)';
+                img.style.filter = 'brightness(0.5)';
+                img.style.zIndex = '1';
+            }
+        });
+    }
+
+    carousel.addEventListener('scroll', setActiveImage);
+    window.addEventListener('resize', setActiveImage);
+
+    // Initial highlight
+    setActiveImage();
+});
+</script>
+   </body>
+</html>
